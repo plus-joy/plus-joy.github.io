@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>オリジナルかるた読み上げメーカー</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <h1>オリジナルかるた読み上げメーカー</h1>
+
+    <div class="setting-area">
+        <h2>読み上げリスト</h2>
+        <p>単語を1行に1つずつ入力してください。</p>
+        <textarea id="word-list" rows="10" placeholder="りんご
+ごりら
+らっぱ
+..."></textarea>
+
+        <h2>設定</h2>
+        <label for="card-count">読み上げる枚数：</label>
+        <input type="number" id="card-count" value="10" min="1">
+        
+        <button id="start-btn">読み上げ開始</button>
+    </div>
+
+    <div class="status-area">
+        <h2>読み上げ状況</h2>
+        <p id="status-text">待機中です...</p>
+    </div>
+
+    <script src="script.js"></script>
+ <footer>
+      <p>&copy; 2025 puruwa</p>
+      <p><a href="terms.html">利用規約</a></p>
+    </footer> </body>
+</html>
